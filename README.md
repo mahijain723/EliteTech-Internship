@@ -2,35 +2,26 @@
 
 This repository contains all the tasks completed during my Elite Tech Internship.
 
-## Tasks
+---
 
-### Task 1 - Big Data Analysis using PySpark
-- Analyzed Netflix Movies and TV Shows dataset.
-- Performed data preprocessing and exploratory data analysis using PySpark.
-- Generated insights using Spark DataFrame operations.
+## Task 1 - Big Data Analysis using PySpark
 
-**Tools Used**
+### Description
+Performed big data analysis on the Netflix Movies and TV Shows dataset using PySpark. The project includes data preprocessing, exploration, and extraction of meaningful insights using Spark DataFrames.
+
+### Tools & Technologies
 - Python
 - PySpark
 - Jupyter Notebook
 
 ---
 
-### Task 2 - Blinkit Sales Dashboard
-- Interactive sales dashboard built in Tableau.
-- Visualized KPIs, sales trends, outlet performance, and product categories.
+## Task 2 - Titanic Survival Prediction
 
-**Tools Used**
-- Tableau
-- Excel
+### Description
+Developed a machine learning model to predict passenger survival on the Titanic dataset. The project includes data preprocessing, feature engineering, model training, evaluation, and deployment using Streamlit.
 
----
-
-### Task 3 - Titanic Survival Prediction
-- Built a machine learning model to predict passenger survival.
-- Performed data preprocessing, feature engineering, model training, and evaluation.
-
-**Tools Used**
+### Tools & Technologies
 - Python
 - Pandas
 - Scikit-learn
@@ -38,15 +29,26 @@ This repository contains all the tasks completed during my Elite Tech Internship
 
 ---
 
-### Task 4 - Amazon Sentiment Analysis
-- Built a sentiment analysis model for Amazon product reviews.
-- Used TF-IDF vectorization and Machine Learning for sentiment prediction.
-- Developed a Streamlit web application for real-time predictions.
+## Task 3 - Blinkit Sales Dashboard
 
-**Tools Used**
+### Description
+Designed an interactive Tableau dashboard to analyze Blinkit's sales performance. The dashboard provides insights into sales trends, outlet performance, item categories, and key performance indicators (KPIs).
+
+### Tools & Technologies
+- Tableau
+- Microsoft Excel
+
+---
+
+## Task 4 - Amazon Sentiment Analysis
+
+### Description
+Built a sentiment analysis model for Amazon product reviews using Natural Language Processing (NLP). The project uses TF-IDF vectorization and machine learning to classify customer reviews as positive or negative. A Streamlit application was also developed for real-time sentiment prediction.
+
+### Tools & Technologies
 - Python
-- Scikit-learn
 - NLTK
+- Scikit-learn
 - Streamlit
 
 ---
@@ -64,6 +66,21 @@ This repository contains all the tasks completed during my Elite Tech Internship
 
 ---
 
+## Repository Structure
+
+```
+EliteTech-Internship/
+├── Task-1-Big-Data-Analysis/
+├── Task-2-Titanic-Prediction/
+├── Task-3-Blinkit-Dashboard/
+├── Task-4-Sentiment-Analysis/
+└── README.md
+```
+
+---
+
 ## Author
 
 **Mahi Jain**
+
+B.Tech Data Science Student
